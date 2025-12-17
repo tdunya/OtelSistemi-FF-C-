@@ -1,0 +1,16 @@
+C:\Users\user\Desktop\OtelSistemi\obj\Debug\net10.0-windows\OtelSistemi.Form1.resources
+C:\Users\user\Desktop\OtelSistemi\obj\Debug\net10.0-windows\OtelSistemi.csproj.GenerateResource.cache
+C:\Users\user\Desktop\OtelSistemi\obj\Debug\net10.0-windows\OtelSistemi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\OtelSistemi\obj\Debug\net10.0-windows\OtelSistemi.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\OtelSistemi\obj\Debug\net10.0-windows\OtelSistemi.AssemblyInfo.cs
+C:\Users\user\Desktop\OtelSistemi\obj\Debug\net10.0-windows\OtelSistemi.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\OtelSistemi\bin\Debug\net10.0-windows\OtelSistemi.exe
+C:\Users\user\Desktop\OtelSistemi\bin\Debug\net10.0-windows\OtelSistemi.deps.json
+C:\Users\user\Desktop\OtelSistemi\bin\Debug\net10.0-windows\OtelSistemi.runtimeconfig.json
+C:\Users\user\Desktop\OtelSistemi\bin\Debug\net10.0-windows\OtelSistemi.dll
+C:\Users\user\Desktop\OtelSistemi\bin\Debug\net10.0-windows\OtelSistemi.pdb
+C:\Users\user\Desktop\OtelSistemi\obj\Debug\net10.0-windows\OtelSistemi.dll
+C:\Users\user\Desktop\OtelSistemi\obj\Debug\net10.0-windows\refint\OtelSistemi.dll
+C:\Users\user\Desktop\OtelSistemi\obj\Debug\net10.0-windows\OtelSistemi.pdb
+C:\Users\user\Desktop\OtelSistemi\obj\Debug\net10.0-windows\OtelSistemi.genruntimeconfig.cache
+C:\Users\user\Desktop\OtelSistemi\obj\Debug\net10.0-windows\ref\OtelSistemi.dll
